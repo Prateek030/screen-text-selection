@@ -1,0 +1,11 @@
+
+### 2. **requirements.txt**[2]
+```txt
+pyautogui>=0.9.54
+pytesseract>=0.3.10
+Pillow>=10.0.0
+mss>=9.0.0
+pyperclip>=1.8.2
+mouse>=0.7.1
+pytest>=7.4.0  # for testing
+black>=23.0.0  # code formatting
